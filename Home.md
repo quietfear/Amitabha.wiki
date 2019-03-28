@@ -1,0 +1,2 @@
+Welcome to the Amitabha wiki!
+Amitabha is Pure Land Buddhism,also referred to as Amidism in English,i s a broad branch of Mahayana Buddhism and one of the most widely practiced tradition of Buddhism in East Asia.Pure Land is a tradition of Buddhist teachings that are focused on the Buddha Amitabha.
